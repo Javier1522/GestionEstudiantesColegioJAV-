@@ -1,0 +1,160 @@
+{
+  "info": {
+    "name": "GestionEstudiantes - AA3 EV01",
+    "_postman_id": "c21a2f0f-1111-2222-3333-444455556666",
+    "description": "Colección para probar el módulo de Alumnos (Jersey + JDBC).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Ping Salud",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/alumnos/salud",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "alumnos",
+            "salud"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Listar Alumnos",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/alumnos",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "alumnos"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Obtener por ID",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/alumnos/1",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "alumnos",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Crear Alumno",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nombre\": \"María\", \"apellido\": \"López\", \"correo\": \"maria.lopez@colegio.edu\"}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/alumnos",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "alumnos"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Actualizar Alumno",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nombre\": \"María\", \"apellido\": \"López\", \"correo\": \"maria.actualizada@colegio.edu\"}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/alumnos/1",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "alumnos",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Eliminar Alumno",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/api/alumnos/1",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "alumnos",
+            "1"
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080/gestion-estudiantes"
+    }
+  ]
+}
